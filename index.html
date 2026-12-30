@@ -527,38 +527,6 @@ d.remove();led.onclick();
 };
 document.body.appendChild(led);
 </script>
-<script>
-let endBtn=document.createElement('button');
-endBtn.innerText='🏁 ভিডিও শেষ';
-endBtn.style.cssText='position:fixed;right:12px;bottom:90px;z-index:99999;background:linear-gradient(90deg,#e11d2e,#991b1b);color:#fff;font-weight:700;font-size:16px;padding:12px 18px;border:2px solid #facc15;border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,.5)';
-document.body.appendChild(endBtn);
-endBtn.onclick=function(){
-let st=document.createElement('style');
-st.innerHTML='@keyframes endZoom{0%{transform:scale(.2) rotateY(180deg);opacity:0}70%{transform:scale(1.12) rotateY(0)}100%{transform:scale(1);opacity:1}}@keyframes endRays{from{transform:rotate(0)}to{transform:rotate(360deg)}}@keyframes endFall{from{transform:translateY(-12vh) rotate(0)}to{transform:translateY(112vh) rotate(540deg)}}@keyframes endFade{from{opacity:0;transform:translateY(28px) scale(.92)}to{opacity:1;transform:translateY(0) scale(1)}}@keyframes endBell{0%,100%{transform:rotate(0)}25%{transform:rotate(24deg)}75%{transform:rotate(-24deg)}}@keyframes endShine{from{background-position:-200% 0}to{background-position:200% 0}}@keyframes endRing{0%,100%{box-shadow:0 0 24px #facc15}50%{box-shadow:0 0 58px #facc15}}';
-document.head.appendChild(st);
-let out=document.createElement('div');
-out.style.cssText='position:fixed;inset:0;z-index:100000;overflow:hidden;background:radial-gradient(circle at center,#f87171,#b91c1c 45%,#450a0a 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:20px';
-out.innerHTML='<div style="position:absolute;width:170vmax;height:170vmax;background:repeating-conic-gradient(from 0deg,rgba(250,204,21,.16) 0deg 9deg,transparent 9deg 20deg);border-radius:50%;animation:endRays 24s linear infinite"></div><div style="position:relative;border:3px solid #facc15;border-radius:22px;padding:22px 30px;background:rgba(0,0,0,.28);backdrop-filter:blur(3px);animation:endZoom 1.4s ease both,endRing 1.6s infinite"><div style="font-size:52px;font-weight:900;line-height:1;background:linear-gradient(100deg,#fff 38%,#facc15 50%,#fff 62%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:endShine 2.2s linear infinite">Mahi NEWS</div><div style="letter-spacing:3px;font-size:13px;margin-top:7px">সত্যের সন্ধানে প্রতিদিন</div></div><div style="position:relative;font-size:27px;font-weight:900;margin-top:26px;text-shadow:0 4px 18px #000;animation:endFade 1s 1s both">আজকের মতো এখানেই শেষ</div><div style="position:relative;font-size:18px;margin-top:9px;text-shadow:0 3px 12px #000;animation:endFade 1s 1.6s both">সাথে থাকার জন্য ধন্যবাদ ❤️<br>আবার দেখা হবে ইনশাআল্লাহ</div><div style="position:relative;margin-top:22px;background:#fff;color:#b91c1c;font-weight:900;padding:11px 19px;border-radius:999px;box-shadow:0 10px 28px rgba(0,0,0,.4);animation:endFade 1s 2.3s both"><span style="display:inline-block;font-size:23px;animation:endBell .65s infinite">🔔</span> পেজটি ফলো করে পাশে থাকুন</div><div id="endCount" style="position:relative;font-size:38px;font-weight:900;color:#facc15;margin-top:18px;text-shadow:0 4px 16px #000"></div><div style="position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.72);padding:9px 0;font-weight:700"><marquee>ধন্যবাদ আমাদের স্পন্সরদের &nbsp;•&nbsp; Mahi NEWS এর সাথেই থাকুন &nbsp;•&nbsp; PordaLab দিয়ে তৈরি</marquee></div>';
-document.body.appendChild(out);
-for(let i=0;i<70;i++){
-let p=document.createElement('div');
-p.innerText=['✨','⭐','❤️','👍','🎉'][i%5];
-p.style.cssText='position:absolute;top:-40px;left:'+(Math.random()*100)+'%;font-size:'+(15+Math.random()*24)+'px;animation:endFall '+(2.6+Math.random()*3.2)+'s linear '+(Math.random()*2.4)+'s both';
-out.appendChild(p);
-}
-let n=3;
-let timer=setInterval(function(){
-let c=document.getElementById('endCount');
-if(c)c.innerText=n>0?n:'';
-n--;
-if(n<-1){
-clearInterval(timer);
-document.querySelectorAll('video').forEach(function(v){if(v.srcObject){v.srcObject.getTracks().forEach(function(t){t.stop()})}});
-out.remove();
-}
-},1000);
-};
-</script>
-</body>
+ </body>
 </html>
 <!-- Developed by SAKIB | Mahi News | 01828193105 -->
