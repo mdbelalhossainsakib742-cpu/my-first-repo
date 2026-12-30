@@ -1,0 +1,53 @@
+!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PordaLab Panel</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#0b1220;color:#fff}
+.box{max-width:520px;margin:auto;padding:20px}
+h1{text-align:center}.red{color:#e11d2e}
+label{color:#cbd5e1}
+input,textarea{width:100%;box-sizing:border-box;padding:14px;margin:6px 0 14px;border:0;border-radius:10px;font-size:17px}
+button{width:100%;padding:15px;border:0;border-radius:10px;background:#e11d2e;color:#fff;font-size:18px;font-weight:800;margin:6px 0}
+.dark{background:#24344d}.green{background:#16a34a}
+.row{display:flex;gap:8px}
+</style>
+</head>
+<body><div class="box">
+<h1>Porda<span class="red">Lab</span> প্যানেল</h1>
+
+<label>শিরোনাম</label>
+<input id="headline" placeholder="যেমন: চকরিয়ায় সরাসরি">
+<label>রিপোর্টারের নাম</label>
+<input id="reporter" placeholder="যেমন: বেলাল উদ্দিন">
+<label>জায়গা</label>
+<input id="place" placeholder="যেমন: চিরিঙ্গা, চকরিয়া">
+<label>নিচের চলতি খবর</label>
+<textarea id="ticker" rows="3" placeholder="একটার পর একটা খবর লিখো"></textarea>
+
+<button class="green" onclick="send()">📡 পর্দায় পাঠাও</button>
+<div class="row">
+<button onclick="setMode('live')">🔴 LIVE চালু</button>
+<button class="dark" onclick="setMode('off')">LIVE বন্ধ</button>
+</div>
+<button onclick="setMode('breaking')">🚨 ব্রেকিং নিউজ</button>
+<button class="dark" onclick="location.href='index.html'">⬅️ ড্যাশবোর্ডে ফিরো</button>
+<p id="msg"></p>
+</div>
+<script>
+function send(){
+ localStorage.setItem('pl_data',JSON.stringify({
+  headline:headline.value,reporter:reporter.value,
+  place:place.value,ticker:ticker.value,time:Date.now()
+ }));
+ msg.innerText='✅ পর্দায় পাঠানো হইছে';
+}
+function setMode(m){
+ localStorage.setItem('pl_mode',m+'|'+Date.now());
+ msg.innerText='✅ মোড বদলাইছে: '+m;
+}
+</script>
+</body>
+</html>
