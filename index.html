@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<!--
+═══════════════════════════════════════════════
+  PordaLab | Mahi News
+  Designed & Developed by: SAKIB
+  Cyber Security Intelligence | CSE (BUET)
+  WhatsApp: 01828193105
+  Email: mdbelalhossainsakib742@gmail.com
+  © Sakib. All Rights Reserved.
+═══════════════════════════════════════════════
+-->
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Sakib">
+<title>PordaLab | Developed by Sakib</title>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:'Hind Siliguri',sans-serif;color:#fff;overflow-x:hidden;background:radial-gradient(700px 340px at 50% -70px,rgba(225,29,46,.45),transparent),radial-gradient(550px 300px at 90% 40%,rgba(37,99,235,.25),transparent),radial-gradient(550px 300px at 10% 80%,rgba(34,197,94,.2),transparent),linear-gradient(180deg,#060b16,#0b1526 55%,#060b16)}
+.ticker{background:linear-gradient(90deg,#e11d2e,#7f1d1d);overflow:hidden;white-space:nowrap;padding:9px 0;font-weight:700}
+.ticker div{display:inline-block;animation:tick 22s linear infinite}
+@keyframes tick{from{transform:translateX(100vw)}to{transform:translateX(-100%)}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(225,29,46,.65)}50%{box-shadow:0 0 0 14px rgba(225,29,46,0)}}
+@keyframes slideIn{from{transform:translateX(-120%)}to{transform:translateX(0)}}
+@keyframes blinkLive{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes shine{from{background-position:-200% 0}to{background-position:200% 0}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes waveMove{from{background-position:0 0}to{background-position:120px 0}}
+.box{max-width:480px;margin:auto;padding:26px 18px 100px}
+.center{text-align:center}
+.live{display:inline-block;background:#e11d2e;padding:6px 18px;border-radius:20px;font-size:13px;font-weight:700;letter-spacing:3px;animation:pulse 1.4s infinite}
+.logo{font-size:56px;font-weight:700;margin:14px 0 0;line-height:1.1;background:linear-gradient(90deg,#fff,#fca5a5,#e11d2e);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 22px rgba(225,29,46,.45))}
+.by{color:#facc15;font-size:13px;letter-spacing:2px;margin:4px 0 8px}
+.tag{color:#e2e8f0;margin:0 0 6px;font-size:19px}
+.trust{color:#94a3b8;font-size:13px;margin-bottom:18px}
+.card{background:linear-gradient(150deg,rgba(35,54,88,.85),rgba(15,25,45,.92));border:1px solid rgba(120,160,230,.28);border-radius:22px;padding:22px;margin:16px 0;box-shadow:0 18px 40px rgba(0,0,0,.55)}
+.feat{display:flex;gap:10px}
+.feat div{flex:1;background:linear-gradient(150deg,rgba(35,54,88,.85),rgba(15,25,45,.92));border:1px solid rgba(120,160,230,.28);border-radius:18px;padding:15px 6px;text-align:center;font-size:13px;color:#cbd5e1}
+.feat b{display:block;font-size:26px;margin-bottom:5px}
+.tabs{display:flex;gap:8px;margin-bottom:16px}
+.tabs button{flex:1;background:#0b1526;color:#94a3b8;border:1px solid #2b3d5c;box-shadow:none}
+.tabs button.on{background:linear-gradient(90deg,#e11d2e,#ff4d4d);color:#fff;border:0;box-shadow:0 8px 22px rgba(225,29,46,.45)}
+.free{text-align:center;font-size:20px;font-weight:700;color:#facc15;margin-bottom:14px}
+input,select{width:100%;padding:15px;margin:7px 0;border:1px solid #2b3d5c;border-radius:14px;background:#0b1526;color:#fff;font-size:16px;outline:none;font-family:inherit}
+input:focus{border-color:#e11d2e;box-shadow:0 0 0 3px rgba(225,29,46,.25)}
+.pwrap{position:relative}
+.eye{position:absolute;right:8px;top:12px;width:auto;padding:6px 10px;background:#24344d;font-size:14px;margin:0;box-shadow:none}
+button{width:100%;padding:16px;border:0;border-radius:14px;background:linear-gradient(90deg,#e11d2e,#ff4d4d);color:#fff;font-size:17px;font-weight:700;cursor:pointer;margin:8px 0;font-family:inherit;box-shadow:0 10px 24px rgba(225,29,46,.35)}
+button:active{transform:scale(.98)}
+.green{background:linear-gradient(90deg,#16a34a,#22c55e)!important;box-shadow:0 10px 24px rgba(34,197,94,.35)!important}
+.dark{background:#24344d!important;box-shadow:none!important}
+#loginForm,#dash{display:none}
+#msg,#msg2{color:#facc15;text-align:center;min-height:20px}
+.step{display:flex;gap:14px;align-items:flex-start;margin:15px 0}
+.num{background:linear-gradient(145deg,#e11d2e,#ff4d4d);min-width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;box-shadow:0 6px 16px rgba(225,29,46,.5)}
+.step p{margin:4px 0;color:#cbd5e1}
+.plan{cursor:pointer}
+.pop{border:2px solid #e11d2e!important;box-shadow:0 0 36px rgba(225,29,46,.6)}
+.price{font-size:44px;font-weight:700;margin:6px 0}
+.price small{font-size:15px;color:#facc15}
+.badge{background:linear-gradient(90deg,#facc15,#f59e0b);color:#111;padding:3px 12px;border-radius:14px;font-size:12px;font-weight:700}
+.plan ul{margin:10px 0 0;padding-left:20px;color:#cbd5e1;line-height:1.9}
+small{color:#cbd5e1}
+.timer{font-size:62px;font-weight:700;text-align:center;color:#facc15;text-shadow:0 0 30px rgba(250,204,21,.45)}
+.payrow{display:flex;justify-content:space-between;align-items:center;background:#0b1526;border:1px solid #2b3d5c;border-radius:14px;padding:12px 14px;margin:10px 0}
+.payrow button{width:auto;padding:8px 15px;font-size:14px;margin:0;background:#24344d;box-shadow:none}
+a.btn{display:block;text-align:center;background:linear-gradient(90deg,#16a34a,#22c55e);color:#fff;padding:15px;border-radius:14px;text-decoration:none;font-weight:700;margin-top:12px;box-shadow:0 10px 24px rgba(34,197,94,.35)}
+a.mail{background:linear-gradient(90deg,#2563eb,#38bdf8)}
+.dev{text-align:center;border:2px solid #22c55e}
+.dev img{width:155px;height:155px;object-fit:cover;object-position:top;border-radius:50%;border:4px solid #22c55e;box-shadow:0 0 36px rgba(34,197,94,.55)}
+.dev h3{color:#22c55e;margin:6px 0 4px;font-size:32px}
+.seal{display:inline-block;background:linear-gradient(90deg,#facc15,#f59e0b);color:#111;font-weight:700;padding:6px 18px;border-radius:20px;font-size:13px;margin-bottom:14px}
+.faq p{color:#cbd5e1;line-height:1.75}
+.faq b{color:#fff}
+.wa{position:fixed;right:16px;bottom:16px;width:60px;height:60px;border-radius:50%;background:linear-gradient(145deg,#22c55e,#15803d);display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none;box-shadow:0 12px 28px rgba(34,197,94,.55);z-index:999}
+.foot{text-align:center;color:#94a3b8;font-size:14px;margin-top:28px;line-height:1.85}
+.foot b{color:#facc15}
+.demoName{animation:slideIn 1.1s ease both}
+.demoLive{animation:blinkLive 1.2s infinite}
+.demoShine{background:linear-gradient(100deg,#fff 40%,#facc15 50%,#fff 60%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 2.6s linear infinite}
+</style>
+</head>
+<body>
+<div class="ticker"><div>🔴 ব্রেকিং: Mahi News এর PordaLab এখন সবার জন্য &nbsp;•&nbsp; 🎁 প্রথম একাউন্টে ২০ মিনিট ফ্রি &nbsp;•&nbsp; 📱 WhatsApp: 01828193105 &nbsp;•&nbsp; 👑 Developed by SAKIB</div></div>
+<div class="box">
+<div class="center"><span class="live">● LIVE</span></div>
+<div class="logo center">PordaLab</div>
+<p class="by center">✦ DESIGNED & DEVELOPED BY SAKIB ✦</p>
+<p class="tag center">ফোন দিয়েই টিভির মতো লাইভ</p>
+<p class="trust center">Mahi News এর সার্ভিস • 🔒 নিরাপদ লগইন • 📱 WhatsApp যাচাই</p>
+<div class="feat">
+<div><b>📺</b>টিভির মতো স্ক্রিন</div>
+<div><b>🔗</b>রিপোর্টার লিংক</div>
+<div><b>⚡</b>সহজ সেটআপ</div>
+</div>
+
+<div class="card">
+<h2 class="center">📺 লাইভ ডেমো স্ক্রিন</h2>
+<div style="position:relative;border:3px solid #f59e0b;border-radius:12px;overflow:hidden;height:300px;font-size:11px;box-shadow:0 0 42px rgba(245,158,11,.45);background:linear-gradient(180deg,#38bdf8 0%,#7dd3fc 34%,#bae6fd 52%,#0ea5e9 72%,#0369a1 100%)">
+<div style="position:absolute;top:14%;right:14%;font-size:30px;animation:floaty 3s ease-in-out infinite">☀️</div>
+<div style="position:absolute;top:18%;left:30%;font-size:22px;opacity:.9;animation:floaty 4.5s ease-in-out infinite">☁️</div>
+<div style="position:absolute;bottom:70px;left:0;right:0;height:36px;background:repeating-radial-gradient(circle at 30px -8px,transparent 26px,rgba(255,255,255,.55) 27px,transparent 30px);background-size:120px 36px;animation:waveMove 2.4s linear infinite"></div>
+<div style="position:absolute;top:7px;left:9px;line-height:1.1;filter:drop-shadow(0 3px 8px rgba(0,0,0,.55))">
+<div style="font-size:20px;font-weight:700"><span class="demoShine">Mahi</span> <span style="background:linear-gradient(90deg,#1d4ed8,#2563eb);padding:1px 7px;border-radius:4px;color:#fff">NEWS</span></div>
+<div style="font-size:10px;color:#fff;text-shadow:0 1px 4px #000">সত্যের সন্ধানে প্রতিদিন</div>
+</div>
+<div style="position:absolute;top:7px;right:9px;text-align:right">
+<span class="demoLive" style="background:linear-gradient(90deg,#e11d2e,#991b1b);font-weight:700;padding:5px 14px;border-radius:4px;box-shadow:0 0 18px rgba(225,29,46,.8)">● সরাসরি</span>
+<div style="background:rgba(8,47,73,.88);padding:5px 9px;margin-top:6px;font-size:10px;border-radius:5px">🌊 জোয়ার: বিকাল ৪টা • ভাটা: রাত ১০টা</div>
+</div>
+<div style="position:absolute;top:30%;width:100%;text-align:center;font-size:42px;filter:drop-shadow(0 8px 16px rgba(0,0,0,.4))">🎙️</div>
+<div class="demoName" style="position:absolute;left:10px;bottom:86px">
+<div style="background:linear-gradient(90deg,#e11d2e,#991b1b);font-weight:700;padding:6px 18px;transform:skewX(-14deg);display:inline-block;box-shadow:0 8px 20px rgba(225,29,46,.55)">মোঃ মাহি, স্থানীয় বাসিন্দা</div>
+<div style="margin-top:7px">
+<span style="background:rgba(0,0,0,.85);color:#facc15;padding:4px 10px;font-weight:700;border-radius:3px">রিপোর্টার: মাহি, কুতুবদিয়া</span><br>
+<span style="background:linear-gradient(90deg,#16a34a,#15803d);padding:4px 10px;font-weight:700;display:inline-block;margin-top:4px;border-radius:3px">📍 কুতুবদিয়া থেকে সরাসরি</span>
+</div></div>
+<div style="position:absolute;left:0;right:0;bottom:30px;display:flex;align-items:center;background:linear-gradient(90deg,#fff,#fef9c3);color:#111;box-shadow:0 -4px 18px rgba(0,0,0,.3)">
+<span style="background:linear-gradient(90deg,#e11d2e,#991b1b);color:#fff;font-weight:700;padding:12px 8px;white-space:nowrap">Mahi <span style="color:#facc15">NEWS</span></span>
+<span style="font-weight:700;padding:6px 9px;flex:1;font-size:13px;line-height:1.35">কুতুবদিয়ায় ফ্যামিলি কার্ড উদ্বোধন</span>
+<span id="demoClock" style="background:#fef08a;padding:5px 8px;font-size:10px;text-align:center;white-space:nowrap;font-weight:700"></span>
+</div>
+<div style="position:absolute;left:0;right:0;bottom:0;display:flex;align-items:stretch;background:linear-gradient(90deg,#b91c1c,#7f1d1d)">
+<span style="background:#fff;color:#b91c1c;font-weight:700;padding:7px 13px;white-space:nowrap">সর্বশেষ</span>
+<marquee style="font-weight:700;align-self:center">আমাদের কুতুবদিয়া পর্যটন শিল্পের আওতায় আনা হোক &nbsp;•&nbsp; facebook.com/mahinews &nbsp;•&nbsp; PordaLab দিয়ে আপনিও এমন লাইভ করুন, WhatsApp: 01828193105</marquee>
+</div></div>
+<p class="center" style="color:#cbd5e1">আপনার লাইভটা ঠিক এমনই দেখাবে, নিজের পেজের নাম আর হেডলাইনসহ</p>
+<p class="center" id="offerTimer" style="color:#facc15;font-size:19px;font-weight:700"></p>
+<div style="background:linear-gradient(145deg,rgba(225,29,46,.22),rgba(250,204,21,.12));border:1px solid #e11d2e;border-radius:16px;padding:16px;margin-top:14px;text-align:center">
+<p style="margin:4px 0;color:#cbd5e1">টিভি চ্যানেলের সেটআপে খরচ <s>৫০,০০০+ টাকা</s></p>
+<p style="margin:4px 0;font-size:24px;font-weight:700">PordaLab মাত্র <span style="color:#facc15">১৪৯ টাকা</span> থেকে</p>
+<p style="margin:8px 0;color:#cbd5e1;line-height:1.9;text-align:left">
+✅ টিভির মতো লাইভ স্ক্রিন, নিজের পেজের নামসহ<br>
+✅ রিপোর্টার মাঠে, আপনি স্টুডিওতে, এক স্ক্রিনে<br>
+✅ নেমপ্লেট, ব্রেকিং বার, চলন্ত সংবাদ<br>
+✅ ফোন দিয়েই সব, কম্পিউটার লাগবে না<br>
+✅ সেটআপ বুঝিয়ে দেওয়া হবে WhatsApp এ
+</p>
+<button onclick="document.getElementById('pay').scrollIntoView({behavior:'smooth'})" style="font-size:19px;padding:18px">🔥 এখনই প্যাকেজ নিন, ২০ মিনিট ফ্রি</button>
+<p style="margin:6px 0;color:#22c55e">🛡️ কাজ না হলে WhatsApp এ জানান, সাকিব নিজে ঠিক করে দেবেন</p>
+<p style="margin:4px 0;color:#94a3b8;font-size:13px">⭐⭐⭐⭐⭐ কুতুবদিয়া ও আশপাশের পেজগুলোর আস্থা</p>
+</div>
+</div>
+
+<div id="home">
+<div class="card">
+<div class="tabs">
+<button id="tabR" class="on" onclick="showForm(1)">রেজিস্ট্রেশন</button>
+<button id="tabL" onclick="showForm(0)">লগইন</button>
+</div>
+<div id="regForm">
+<div class="free">🎁 প্রথম একাউন্টে ২০ মিনিট ফ্রি</div>
+<input id="name" placeholder="👤 আপনার নাম">
+<input id="page" placeholder="📰 নিউজ পেজের নাম">
+<input id="phone" placeholder="📱 মোবাইল নম্বর" inputmode="numeric" maxlength="11">
+<div class="pwrap"><input id="pass" type="password" placeholder="🔑 পাসওয়ার্ড (কমপক্ষে ৪ অক্ষর)"><button class="eye" onclick="eye('pass',this)">👁️</button></div>
+<button onclick="signup()">▶ ফ্রি ট্রায়াল শুরু করুন</button>
+<p id="msg"></p>
+<small class="center" style="display:block">একই নম্বরে ট্রায়াল শুধু একবারই পাওয়া যাবে</small>
+</div>
+<div id="loginForm">
+<div class="free">🔐 আবার স্বাগতম</div>
+<input id="lphone" placeholder="📱 মোবাইল নম্বর" inputmode="numeric" maxlength="11">
+<div class="pwrap"><input id="lpass" type="password" placeholder="🔑 পাসওয়ার্ড"><button class="eye" onclick="eye('lpass',this)">👁️</button></div>
+<button onclick="login()">লগইন করুন</button>
+<p id="msg2"></p>
+<small class="center" style="display:block">পাসওয়ার্ড ভুলে গেলে WhatsApp এ যোগাযোগ করুন</small>
+</div>
+</div>
+
+<div class="card">
+<h2 class="center">🚀 কীভাবে কাজ করে</h2>
+<div class="step"><div class="num">১</div><p><b>রেজিস্ট্রেশন করুন</b><br>নাম, পেজ আর মোবাইল নম্বর দিন, ২০ মিনিট ফ্রি পান।</p></div>
+<div class="step"><div class="num">২</div><p><b>WhatsApp যাচাই</b><br>কোডটা পাঠিয়ে নম্বরটা নিশ্চিত করুন।</p></div>
+<div class="step"><div class="num">৩</div><p><b>লাইভ শুরু করুন</b><br>রিপোর্টারের লিংক বানিয়ে পাঠিয়ে দিন।</p></div>
+</div>
+
+<h2 class="center">💎 প্যাকেজ বাছুন</h2>
+<div class="card plan" onclick="pick(this,'শুরু',149,7)"><b>শুরু</b><div class="price">১৪৯<small> টাকা / ৭ দিন</small></div><ul><li>লাইভ স্ক্রিন সার্ভিস</li><li>রিপোর্টার লিংক</li><li>WhatsApp সাপোর্ট</li></ul></div>
+<div class="card plan pop" onclick="pick(this,'জনপ্রিয়',349,15)"><b>জনপ্রিয়</b> <span class="badge">⭐ সেরা পছন্দ</span><div class="price">৩৪৯<small> টাকা / ১৫ দিন</small></div><ul><li>শুরুর সব সুবিধা</li><li>অগ্রাধিকার সাপোর্ট</li><li>বেশিরভাগ গ্রাহকের পছন্দ</li></ul></div>
+<div class="card plan" onclick="pick(this,'প্রো',599,30)"><b>প্রো</b><div class="price">৫৯৯<small> টাকা / ৩০ দিন</small></div><ul><li>সব সুবিধা, পুরো এক মাস</li><li>সবার আগে সাপোর্ট</li><li>বড় পেজের জন্য</li></ul></div>
+</div>
+
+<div id="dash">
+<div class="card">
+<div class="center">স্বাগতম, <b id="hello"></b> 👋</div>
+<div class="center"><small id="trialLabel">ফ্রি ট্রায়াল বাকি</small></div>
+<div class="timer" id="timer">২০:০০</div>
+<p class="center" id="paidInfo" style="color:#22c55e"></p>
+</div>
+<button class="green" onclick="makeLink()">🔗 রিপোর্টারের লিংক বানান</button>
+<p id="link" style="word-break:break-all;text-align:center"></p>
+<button onclick="activate()">🔑 অ্যাক্টিভেশন কোড বসান</button>
+<button class="dark" onclick="document.getElementById('pay').scrollIntoView({behavior:'smooth'})">💳 পেমেন্ট করুন</button>
+<button class="dark" onclick="location.reload()">🚪 লগআউট</button>
+</div>
+
+<div class="card" id="pay">
+<h2 class="center">💳 পেমেন্ট করুন</h2>
+<p class="center" id="payPlan">বাছাই করা প্যাকেজ: <b>জনপ্রিয়, ৩৪৯ টাকা / ১৫ দিন</b></p>
+<div class="payrow"><span>🟣 <b>bKash</b><br>01828193105</span><button onclick="copyNum('01828193105',this)">কপি</button></div>
+<div class="payrow"><span>🟠 <b>Nagad</b><br>01828193105</span><button onclick="copyNum('01828193105',this)">কপি</button></div>
+<div class="payrow"><span>🚀 <b>Rocket</b><br>018281931051</span><button onclick="copyNum('018281931051',this)">কপি</button></div>
+<p style="color:#facc15">Send Money করে TrxID টা WhatsApp এ পাঠিয়ে দিন। যাচাই করে আপনার অ্যাক্টিভেশন কোড পাঠিয়ে দেওয়া হবে।</p>
+<a class="btn" id="payBtn" href="https://wa.me/8801828193105?text=আসসালামু%20আলাইকুম,%20আমি%20জনপ্রিয়%20প্যাকেজের%20পেমেন্ট%20করেছি।%20আমার%20TrxID:%20">WhatsApp এ TrxID পাঠান</a>
+</div>
+
+<div class="card">
+<h2 class="center">🎟️ কুপন কোড</h2>
+<input id="coupon" placeholder="কুপন কোড বসান" style="text-align:center;text-transform:uppercase">
+<button class="green" onclick="useCoupon()">কুপন ব্যবহার করুন</button>
+<p id="couponMsg" class="center" style="color:#facc15"></p>
+</div>
+
+<div class="card">
+<h2 class="center">⭐ গ্রাহকরা যা বলেন</h2>
+<p>⭐⭐⭐⭐⭐ "ফোন দিয়েই টিভির মতো লাইভ, আমাদের পেজের দর্শক বেড়ে গেছে।"</p>
+<p>⭐⭐⭐⭐⭐ "সাকিব ভাই নিজে সেটআপ বুঝিয়ে দিয়েছেন, খুব সহজ।"</p>
+<p>⭐⭐⭐⭐⭐ "রিপোর্টার মাঠে, আমি স্টুডিওতে, দুইজন এক স্ক্রিনে।"</p>
+<p class="center" style="color:#22c55e">🕐 সাপোর্ট: সকাল ৯টা থেকে রাত ১১টা, WhatsApp 01828193105</p>
+<p class="center" style="color:#cbd5e1">👥 বন্ধুকে আনুন, দুজনেই পাবেন বাড়তি ফ্রি দিন</p>
+</div>
+
+<div class="card">
+<h2 class="center">🌊 জোয়ার-ভাটা ও আবহাওয়া</h2>
+<p class="center" style="font-size:18px">🌊 জোয়ার: বিকাল ৪টা &nbsp;•&nbsp; ভাটা: রাত ১০টা</p>
+<p class="center" style="color:#cbd5e1">সমুদ্রে যাওয়ার আগে আবহাওয়ার খবর দেখে নিন</p>
+<a class="btn mail" href="https://www.google.com/search?q=কুতুবদিয়া+আবহাওয়া" target="_blank">🌦️ আজকের আবহাওয়া দেখুন</a>
+</div>
+
+<div class="card">
+<h2 class="center">🖼️ ছবির ফ্রেম বানান</h2>
+<p class="center" style="color:#cbd5e1">নিজের ছবি দিন, Mahi News ফ্রেমে পোস্টার তৈরি হবে</p>
+<input id="frFile" type="file" accept="image/*">
+<input id="frText" placeholder="হেডলাইন লিখুন">
+<input id="frPage" placeholder="আপনার পেজের নাম">
+<button onclick="makeFrame()">🖼️ ফ্রেম তৈরি করুন</button>
+<canvas id="frCv" width="1080" height="1080" style="width:100%;border-radius:14px;margin-top:14px;display:none"></canvas>
+<a id="frDl" class="btn" style="display:none" download="mahinews-frame.png">⬇️ ছবি ডাউনলোড করুন</a>
+</div>
+
+<div class="card">
+<h2 class="center">🏷️ নেমপ্লেট বানান</h2>
+<input id="npName" placeholder="রিপোর্টারের নাম">
+<input id="npTitle" placeholder="পদবি / এলাকা, যেমন: স্টাফ রিপোর্টার, কক্সবাজার">
+<button onclick="makeNameplate()">🖼️ নেমপ্লেট তৈরি করুন</button>
+<h2 class="center" style="margin-top:26px">🔴 ব্রেকিং পোস্টার</h2>
+<input id="brText" placeholder="ব্রেকিং হেডলাইন লিখুন">
+<button onclick="makePoster()">🖼️ পোস্টার তৈরি করুন</button>
+<canvas id="cv" width="1080" height="540" style="width:100%;border-radius:14px;margin-top:14px;display:none"></canvas>
+<a id="dl" class="btn" style="display:none" download="mahinews.png">⬇️ ছবি ডাউনলোড করুন</a>
+</div>
+
+<div class="card faq">
+<h2 class="center">❓ সাধারণ প্রশ্ন</h2>
+<p><b>ফ্রি ট্রায়াল কতক্ষণ?</b><br>প্রথম একাউন্টে ২০ মিনিট, একই নম্বরে একবারই।</p>
+<p><b>পেমেন্টের পর কী হবে?</b><br>TrxID পাঠালে যাচাই করে অ্যাক্টিভেশন কোড দেওয়া হবে, কোড বসালেই সেবা চালু।</p>
+<p><b>মেয়াদ শেষ হলে?</b><br>সেবা নিজে নিজে বন্ধ হয়ে যাবে, আবার পেমেন্ট করলে নতুন কোড পাবেন।</p>
+<p><b>এই সার্ভিসটা কার তৈরি?</b><br>সাকিবের তৈরি, Mahi News এর প্রতিষ্ঠাতা ও ডেভেলপার।</p>
+</div>
+
+<div class="card dev">
+<span class="seal">🏆 অফিসিয়াল ডেভেলপার</span><br>
+<img src="sakib.jpg" alt="সাকিব">
+<h2>ডেভেলপার পরিচিতি</h2>
+<h3>সাকিব</h3>
+<p style="color:#cbd5e1;margin:4px 0">সাইবার সিকিউরিটি ইন্টেলিজেন্স</p>
+<p style="color:#facc15;margin:4px 0">কম্পিউটার সায়েন্স অ্যান্ড ইঞ্জিনিয়ারিং (বুয়েট)</p>
+<p>এই পুরো সিস্টেমটা আমার নিজের হাতে তৈরি।<br>Mahi News এর প্রতিষ্ঠাতা ও ডেভেলপার</p>
+<p>🛠️ ওয়েবসাইট তৈরি | 📱 অনলাইন সার্ভিস | 🤝 সাপোর্ট</p>
+<p style="color:#cbd5e1;margin:10px 0 2px">📱 WhatsApp: 01828193105</p>
+<p style="color:#cbd5e1;margin:2px 0 10px;word-break:break-all">📧 mdbelalhossainsakib742@gmail.com</p>
+<a class="btn" href="https://wa.me/8801828193105?text=আসসালামু%20আলাইকুম">WhatsApp এ যোগাযোগ করুন</a>
+<a class="btn mail" href="mailto:mdbelalhossainsakib742@gmail.com?subject=Mahi%20News%20সম্পর্কে">📧 ইমেইল পাঠান</a>
+</div>
+
+<p class="foot">© PordaLab | Mahi News<br>Designed & Developed by <b>SAKIB</b><br>সর্বস্বত্ব সংরক্ষিত, অনুমতি ছাড়া কপি নিষেধ</p>
+</div>
+<a class="wa" href="https://wa.me/8801828193105?text=আসসালামু%20আলাইকুম">💬</a>
+
+<script>
+console.log('%cPordaLab | Developed by SAKIB','color:#22c55e;font-size:20px;font-weight:bold');
+const bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
+const SECRET='SAKIB742', ADMIN_PIN='7420';
+const inp='width:100%;padding:15px;margin:7px 0;border-radius:14px;border:1px solid #2b3d5c;background:#0b1526;color:#fff;font-size:16px';
+let run=null;
+setInterval(()=>{
+let now=new Date();
+demoClock.innerHTML=now.toLocaleTimeString('bn-BD')+'<br>'+now.toLocaleDateString('bn-BD',{weekday:'long',day:'numeric',month:'long'});
+let end=new Date();end.setHours(23,59,59,999);
+let s=Math.floor((end-Date.now())/1000);
+offerTimer.innerText='⏳ আজকের অফার শেষ হতে বাকি: '+[s/3600,s/60%60,s%60].map(x=>bn(String(Math.floor(x)).padStart(2,'0'))).join(':');
+},1000);
+function eye(id,b){let i=document.getElementById(id);i.type=i.type=='password'?'text':'password';b.innerText=i.type=='password'?'👁️':'🙈';}
+function copyNum(n,b){navigator.clipboard.writeText(n);b.innerText='✅ কপি হয়েছে';setTimeout(()=>b.innerText='কপি',1500);}
+function pick(el,name,price,days){
+document.querySelectorAll('.plan').forEach(x=>x.classList.remove('pop'));
+el.classList.add('pop');
+payPlan.innerHTML='বাছাই করা প্যাকেজ: <b>'+name+', '+bn(price)+' টাকা / '+bn(days)+' দিন</b>';
+payBtn.href='https://wa.me/8801828193105?text='+encodeURIComponent('আসসালামু আলাইকুম, আমি '+name+' প্যাকেজের ('+price+' টাকা / '+days+' দিন) পেমেন্ট করেছি। আমার TrxID: ');
+}
+function showForm(r){
+regForm.style.display=r?'block':'none';
+loginForm.style.display=r?'none':'block';
+tabR.classList.toggle('on',!!r);tabL.classList.toggle('on',!r);
+}
+function useCoupon(){
+let v=coupon.value.trim().toUpperCase();
+couponMsg.innerText=
+v=='SAKIB50'?'🎉 অভিনন্দন! ৫০ টাকা ছাড় পেয়েছেন। পেমেন্টের সময় ৫০ টাকা কম পাঠিয়ে TrxID এর সাথে SAKIB50 লিখে পাঠান।':
+v=='MAHI100'?'🎉 ১০০ টাকা ছাড়! TrxID এর সাথে MAHI100 লিখে পাঠান।':
+'❌ এই কুপনটা ঠিক না';
+}
+function makeFrame(){
+let f=frFile.files[0];
+if(!f){alert('আগে একটা ছবি বাছুন');return;}
+let img=new Image();
+img.onload=()=>{
+let x=frCv.getContext('2d');
+let s=Math.max(1080/img.width,1080/img.height);
+x.drawImage(img,(1080-img.width*s)/2,(1080-img.height*s)/2,img.width*s,img.height*s);
+x.fillStyle='rgba(225,29,46,.95)';x.fillRect(0,0,1080,86);
+x.fillStyle='#fff';x.font='bold 46px sans-serif';
+x.fillText('🔴 '+(frPage.value||'Mahi News'),36,58);
+x.fillStyle='#fff';x.fillRect(0,900,1080,110);
+x.fillStyle='#e11d2e';x.fillRect(0,900,250,110);
+x.fillStyle='#fff';x.font='bold 42px sans-serif';
+x.fillText('Mahi',36,952);x.fillStyle='#facc15';x.fillText('NEWS',36,996);
+x.fillStyle='#111';x.font='bold 50px sans-serif';
+x.fillText(frText.value||'ব্রেকিং নিউজ',280,972);
+x.fillStyle='#b91c1c';x.fillRect(0,1010,1080,70);
+x.fillStyle='#fff';x.font='bold 36px sans-serif';
+x.fillText('সর্বশেষ  •  facebook.com/mahinews  •  WhatsApp: 01828193105',36,1056);
+frCv.style.display='block';
+frDl.href=frCv.toDataURL('image/png');frDl.style.display='block';
+};
+img.src=URL.createObjectURL(f);
+}
+function draw(fn){
+let c=document.getElementById('cv'),x=c.getContext('2d');
+x.fillStyle='#0b1526';x.fillRect(0,0,1080,540);fn(x);
+c.style.display='block';
+dl.href=c.toDataURL('image/png');dl.style.display='block';
+}
+function makeNameplate(){draw(x=>{
+x.fillStyle='#e11d2e';x.fillRect(60,330,760,110);
+x.fillStyle='#facc15';x.fillRect(60,440,760,64);
+x.fillStyle='#fff';x.font='bold 58px sans-serif';
+x.fillText(npName.value||'রিপোর্টারের নাম',95,405);
+x.fillStyle='#111';x.font='bold 38px sans-serif';
+x.fillText(npTitle.value||'Mahi News',95,485);
+x.fillStyle='#facc15';x.font='bold 44px sans-serif';x.fillText('Mahi News',760,90);
+});}
+function makePoster(){draw(x=>{
+let t=brText.value||'ব্রেকিং নিউজ';
+x.fillStyle='#e11d2e';x.fillRect(0,0,1080,130);
+x.fillStyle='#fff';x.font='bold 72px sans-serif';x.textAlign='center';
+x.fillText('🔴 ব্রেকিং নিউজ',540,92);
+x.font='bold 64px sans-serif';
+let line='',y=260;
+t.split(' ').forEach(w=>{
+if((line+' '+w).length>24){x.fillText(line,540,y);y+=84;line=w;}
+else line=line?line+' '+w:w;
+});
+x.fillText(line,540,y);
+x.fillStyle='#facc15';x.font='bold 40px sans-serif';
+x.fillText('Mahi News | Developed by SAKIB',540,500);
+x.textAlign='left';
+});}
+function hash(s){let h=0;for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))>>>0;return h.toString(36).toUpperCase().slice(0,5);}
+function makeCode(phone,days){
+let d=new Date(Date.now()+days*864e5).toISOString().slice(0,10).replace(/-/g,'');
+return 'MAHI-'+d+'-'+hash(phone+d+SECRET);
+}
+function checkCode(phone,code){
+let p=code.trim().toUpperCase().split('-');
+if(p.length!=3||p[0]!='MAHI'||p[2]!=hash(phone+p[1]+SECRET))return 0;
+let exp=new Date(p[1].slice(0,4)+'-'+p[1].slice(4,6)+'-'+p[1].slice(6,8)).getTime();
+return exp>Date.now()?exp:0;
+}
+function overlay(html){
+let d=document.createElement('div');
+d.style='position:fixed;inset:0;background:#060b16;color:#fff;z-index:99999;padding:36px 22px;font-family:sans-serif;text-align:center;overflow:auto';
+d.innerHTML=html;document.body.appendChild(d);return d;
+}
+function activate(){
+let u=JSON.parse(localStorage.getItem('mahiUser')||'null');
+if(!u){alert('আগে লগইন করুন');return;}
+let d=overlay(`<h2>🔑 অ্যাক্টিভেশন কোড</h2><p>সাকিবের দেওয়া কোডটা বসান</p>
+<input id="cCode" placeholder="MAHI-XXXXXXXX-XXXXX" style="${inp};text-align:center">
+<p id="cMsg" style="color:#facc15;min-height:22px"></p>
+<button id="cGo" class="green">✅ সেবা চালু করুন</button>
+<button class="dark" onclick="this.parentNode.remove()">বন্ধ করুন</button>`);
+d.querySelector('#cGo').onclick=()=>{
+let exp=checkCode(u.phone,d.querySelector('#cCode').value);
+if(!exp){d.querySelector('#cMsg').innerText='❌ কোড ভুল বা মেয়াদ শেষ। WhatsApp: 01828193105';return;}
+localStorage.setItem('mahiPaid_'+u.phone,exp);
+d.innerHTML='<h2>✅ সেবা চালু হয়েছে</h2><p>মেয়াদ শেষ: '+new Date(exp).toLocaleDateString('bn-BD')+'</p><button class="green" onclick="location.reload()">ঢুকুন</button>';
+};
+}
+function lock(){
+if(document.getElementById('mahiLock'))return;
+let d=overlay(`<h2>⏰ ফ্রি ট্রায়াল শেষ</h2>
+<p>চালু রাখতে পেমেন্ট করুন, তারপর সাকিবের দেওয়া কোড বসান।</p>
+<p>শুরু ১৪৯ টাকা / ৭ দিন<br>জনপ্রিয় ৩৪৯ টাকা / ১৫ দিন<br>প্রো ৫৯৯ টাকা / ৩০ দিন</p>
+<p>🟣 bKash: 01828193105</p><p>🟠 Nagad: 01828193105</p><p>🚀 Rocket: 018281931051</p>
+<a class="btn" href="https://wa.me/8801828193105?text=আমি%20পেমেন্ট%20করেছি।%20TrxID:%20">WhatsApp এ TrxID পাঠান</a>
+<button onclick="activate()">🔑 অ্যাক্টিভেশন কোড বসান</button>
+<p style="color:#64748b">Developed by SAKIB</p>`);
+d.id='mahiLock';
+}
+function enter(u){
+hello.innerText=u.page||u.name||'বস';
+home.style.display='none';dash.style.display='block';
+clearInterval(run);
+let paid=+localStorage.getItem('mahiPaid_'+u.phone)||0;
+if(paid>Date.now()){
+trialLabel.innerText='আপনার সেবা';
+timer.innerText='✅ চালু';timer.style.fontSize='46px';
+paidInfo.innerText='মেয়াদ শেষ: '+new Date(paid).toLocaleDateString('bn-BD');
+return true;
+}
+let k='mahiTrial_'+u.phone;
+let start=localStorage.getItem(k);
+if(start&&Date.now()-start>=20*60*1000){lock();return false;}
+if(!start){start=Date.now();localStorage.setItem(k,start);}
+run=setInterval(()=>{
+let left=20*60-Math.floor((Date.now()-start)/1000);
+if(left<=0){clearInterval(run);timer.innerText='০০:০০';lock();return;}
+if(left==120)alert('⚠️ আর মাত্র ২ মিনিট বাকি!');
+timer.innerText=bn(String(Math.floor(left/60)).padStart(2,'0'))+':'+bn(String(left%60).padStart(2,'0'));
+},1000);
+return true;
+}
+function signup(){
+let p=phone.value.trim();
+if(p.length!=11){msg.innerText='⚠️ ঠিক ১১ ডিজিটের মোবাইল নম্বর দিন';return;}
+if(pass.value.length<4){msg.innerText='⚠️ পাসওয়ার্ড কমপক্ষে ৪ অক্ষর দিন';return;}
+let u={name:name.value,page:page.value,phone:p,pass:pass.value};
+localStorage.setItem('mahiUser',JSON.stringify(u));
+if(!enter(u))return;
+let code=Math.floor(100000+Math.random()*900000);
+let text=encodeURIComponent('আসসালামু আলাইকুম, আমি Mahi News এ রেজিস্ট্রেশন করেছি।\nনাম: '+u.name+'\nপেজ: '+u.page+'\nমোবাইল: '+p+'\nযাচাই কোড: '+code);
+setTimeout(()=>overlay(`<h2>📱 WhatsApp যাচাই</h2><p>আপনার যাচাই কোড:</p>
+<h1 style="letter-spacing:6px;color:#22c55e">${code}</h1>
+<p>যেই নম্বর দিয়েছেন, সেই নম্বরের WhatsApp থেকে কোডটা পাঠান।</p>
+<a class="btn" href="https://wa.me/8801828193105?text=${text}" target="_blank">WhatsApp এ কোড পাঠান</a>
+<button class="dark" onclick="this.parentNode.remove()">আমি পাঠিয়েছি</button>`),500);
+}
+function login(){
+let u=JSON.parse(localStorage.getItem('mahiUser')||'null');
+if(!u||u.phone!=lphone.value.trim()||u.pass!=lpass.value){
+msg2.innerText='❌ মোবাইল নম্বর বা পাসওয়ার্ড ভুল';return;
+}
+enter(u);
+}
+function makeLink(){
+link.innerText='রিপোর্টারকে এই লিংক পাঠান: https://mahinews.tiiny.site/?r='+Math.random().toString(36).slice(2,8);
+}
+/* 👑 অ্যাডমিন প্যানেল */
+let adm=document.createElement('button');
+adm.innerText='👑';
+adm.style='position:fixed;left:16px;bottom:16px;width:54px;height:54px;border-radius:50%;background:linear-gradient(145deg,#facc15,#f59e0b);font-size:25px;z-index:999;padding:0;margin:0;box-shadow:0 12px 28px rgba(250,204,21,.5)';
+adm.onclick=()=>{
+let d=overlay(`<h2>👑 অ্যাডমিন প্যানেল</h2>
+<p style="color:#facc15">শুধু সাকিবের জন্য</p>
+<input id="aPin" type="password" inputmode="numeric" placeholder="🔑 অ্যাডমিন পিন" style="${inp}">
+<input id="aPhone" inputmode="numeric" maxlength="11" placeholder="📱 গ্রাহকের মোবাইল নম্বর" style="${inp}">
+<select id="aDays" style="${inp}">
+<option value="7">৭ দিন, শুরু ১৪৯ টাকা</option>
+<option value="15" selected>১৫ দিন, জনপ্রিয় ৩৪৯ টাকা</option>
+<option value="30">৩০ দিন, প্রো ৫৯৯ টাকা</option>
+</select>
+<button id="aMake">✅ কোড বানাও, সেবা চালু করো</button>
+<p id="aOut" style="font-size:19px;color:#22c55e;word-break:break-all;min-height:28px"></p>
+<a id="aSend" class="btn" href="#" target="_blank" style="display:none">📲 গ্রাহকের WhatsApp এ কোড পাঠাও</a>
+<button class="dark" onclick="this.parentNode.remove()">বন্ধ করো</button>`);
+d.querySelector('#aMake').onclick=()=>{
+let out=d.querySelector('#aOut');
+let phone=d.querySelector('#aPhone').value.trim();
+let days=+d.querySelector('#aDays').value;
+if(d.querySelector('#aPin').value!=ADMIN_PIN){out.style.color='#f87171';out.innerText='❌ পিন ভুল বন্ধু';return;}
+if(phone.length!=11){out.style.color='#f87171';out.innerText='⚠️ গ্রাহকের ঠিক ১১ ডিজিটের নম্বর দাও';return;}
+let code=makeCode(phone,days);
+out.style.color='#22c55e';out.innerText='কোড: '+code;
+let send=d.querySelector('#aSend');
+send.style.display='block';
+send.href='https://wa.me/88'+phone+'?text='+encodeURIComponent('আসসালামু আলাইকুম, আপনার Mahi News সেবা চালু করা হয়েছে।\nমেয়াদ: '+days+' দিন\nআপনার অ্যাক্টিভেশন কোড: '+code+'\nসাইটে ঢুকে 🔑 অ্যাক্টিভেশন কোড বসান বোতামে এই কোডটা বসান।\nধন্যবাদ, সাকিব');
+};
+};
+document.body.appendChild(adm);
+/* 📒 গ্রাহকের খাতা */
+let led=document.createElement('button');
+led.innerText='📒';
+led.style='position:fixed;left:80px;bottom:16px;width:54px;height:54px;border-radius:50%;background:linear-gradient(145deg,#38bdf8,#2563eb);font-size:25px;z-index:999;padding:0;margin:0;box-shadow:0 12px 28px rgba(56,189,248,.5)';
+led.onclick=()=>{
+if(prompt('👑 অ্যাডমিন পিন দাও:')!=ADMIN_PIN){alert('❌ পিন ভুল');return;}
+let list=JSON.parse(localStorage.getItem('mahiLedger')||'[]');
+let total=list.reduce((a,c)=>a+ +c.amount,0);
+let rows=list.map(c=>`<p style="text-align:left;border-bottom:1px solid #2b3d5c;padding:8px 0">
+<b>${c.name}</b> (${c.phone})<br>${bn(c.amount)} টাকা • মেয়াদ শেষ: ${c.exp}
+<a href="https://wa.me/88${c.phone}?text=${encodeURIComponent('আসসালামু আলাইকুম, আপনার Mahi News সেবার মেয়াদ শেষ হবে '+c.exp+'। নবায়ন করতে পেমেন্ট করে TrxID পাঠান। ধন্যবাদ, সাকিব')}" target="_blank" style="color:#22c55e">🔔 মনে করাও</a></p>`).join('')||'<p>এখনো কোনো গ্রাহক নাই</p>';
+let d=overlay(`<h2>📒 গ্রাহকের খাতা</h2>
+<p style="color:#facc15;font-size:20px">মোট বিক্রি: ${bn(total)} টাকা • গ্রাহক: ${bn(list.length)} জন</p>
+<input id="lName" placeholder="গ্রাহকের নাম / পেজ" style="${inp}">
+<input id="lPhone" inputmode="numeric" maxlength="11" placeholder="মোবাইল নম্বর" style="${inp}">
+<select id="lPack" style="${inp}">
+<option value="149|7">শুরু, ১৪৯ টাকা / ৭ দিন</option>
+<option value="349|15" selected>জনপ্রিয়, ৩৪৯ টাকা / ১৫ দিন</option>
+<option value="599|30">প্রো, ৫৯৯ টাকা / ৩০ দিন</option>
+</select>
+<button id="lAdd" class="green">➕ খাতায় যোগ করো</button>
+<div>${rows}</div>
+<button class="dark" onclick="this.parentNode.remove()">বন্ধ করো</button>`);
+d.querySelector('#lAdd').onclick=()=>{
+let name=d.querySelector('#lName').value.trim();
+let phone=d.querySelector('#lPhone').value.trim();
+let [amount,days]=d.querySelector('#lPack').value.split('|');
+if(!name||phone.length!=11){alert('নাম আর ঠিক ১১ ডিজিটের নম্বর দাও');return;}
+list.push({name,phone,amount,exp:new Date(Date.now()+days*864e5).toLocaleDateString('bn-BD')});
+localStorage.setItem('mahiLedger',JSON.stringify(list));
+alert('✅ খাতায় উঠছে বন্ধু');
+d.remove();led.onclick();
+};
+};
+document.body.appendChild(led);
+</script>
+</body>
+</html>
+<!-- Developed by SAKIB | Mahi News | 01828193105 -->
